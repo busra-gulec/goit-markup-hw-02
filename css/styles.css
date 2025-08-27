@@ -1,0 +1,132 @@
+body {
+  font-family: "Roboto" sans-serif;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+.h1 {
+  background-color: #2e2f42;
+  color: #ffffff;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 56px;
+  line-height: 1;
+  letter-spacing: 2%;
+}
+
+.hero {
+  background-color: #2e2f42;
+}
+
+.order-button {
+  color: #ffffff;
+}
+
+.order-button {
+  background-color: #4d5ae5;
+}
+
+.order-button:hover {
+  background-color: #404bbf;
+}
+
+h2 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 40%;
+  letter-spacing: 2%;
+  text-align: center;
+}
+
+h3 {
+  width: 118px;
+  height: 24px;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 24%;
+  letter-spacing: 2%;
+}
+
+.img {
+  background-color: #F4F4FD;
+}
+
+.class_3 {
+  background-color: #2e2f42;
+  color: #f4f4fd;
+  font-family: Raleway;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 21px;
+    letter-spacing: 3%;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.class_3 span {
+  color: #4d5ae5;
+}
+.class_4 {
+  background-color: #2e2f42;
+  color:#F4F4FD;
+  font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 2%;
+}
+
+.logo {
+  color: #2e2f42;
+  font-size: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  width: 1440;
+  height: 72;
+  font-family: Raleway;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 21px;
+    letter-spacing: 3%;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.logo span {
+  color: #4d5ae5;
+}
+
+button {
+  cursor: pointer;
+}
+
+.menu .menu-ul .menu-item {
+  margin: 20px;
+}
+
+a {
+  text-decoration: none;
+}
+
+.adress :hover {
+  color: #4d5ae5;
+}
+
+.menu-item :hover {
+  color: #4d5ae5;
+}
+
+ul {
+  list-style: none;
+}
+.class_2 {
+  background-color: #FFFFFF;
+}
